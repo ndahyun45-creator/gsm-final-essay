@@ -11,13 +11,15 @@
   }
 
   function prepareReferences() {
-    var sources = document.getElementById('page-sources');
+    var sources = document.getElementById('page-sources') || document.getElementById('reference-list');
+    if (sources) sources.id = 'page-sources';
     if (sources && !sources.querySelector(':scope > details')) {
       var heading = sources.querySelector('h2');
       if (heading) heading.textContent = 'References';
       detailsFor(sources, 'Open references', 'references-list');
     }
     var notes = document.getElementById('course-notes');
+    if (sources && notes) sources.insertAdjacentElement('afterend', notes);
     if (notes && !notes.querySelector(':scope > details')) {
       detailsFor(notes, 'Open lecture-slide notes', 'references-notes');
     }

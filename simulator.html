@@ -81,7 +81,7 @@
   <link rel="stylesheet" href="leaf-i18n.css?v=chosun-20261204">
 <link rel="stylesheet" href="site-header.css">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site-theme.css">
+<link rel="stylesheet" href="site-theme.css?v=final-review-20261204-r2">
 </head>
 <body class="bg-background text-on-surface antialiased font-serif selection:bg-secondary-container selection:text-primary">
 <!-- TOP ACADEMIC INSTITUTIONAL HEADER -->
@@ -132,17 +132,17 @@
 <!-- Mathematical Display Box -->
 <div class="my-5 p-4 rounded bg-[#f5f8f5] border border-[#d6e3d8] text-center font-mono formula-display">
 <div class="text-lg font-bold text-primary tracking-wide" aria-label="CBAM obligation formula">
-<span class="formula-line">CBAM obligation<sub class="text-xs">g</sub> = max[0; SEE<sub class="text-xs">g</sub> −</span>
-<span class="formula-line">SEFA<sub class="text-xs">g</sub> − (SECPP<sub class="text-xs">g</sub> / RP<sub class="text-xs">CBAM</sub>)] × M<sub class="text-xs">g</sub></span>
+<span class="formula-line">CBAM obligation<sub>g</sub></span>
+<span class="formula-line">= max[0; SEE<sub>g</sub> − SEFA<sub>g</sub> − (SECPP<sub>g</sub> / RP<sub>CBAM</sub>)] × M<sub>g</sub></span>
 </div>
 <div class="text-[11px] text-on-surface-variant mt-2 font-serif italic">
-                Never below zero: T<sub class="text-[9px]">i</sub> ≥ 0
+                Result: certificate quantity (tCO₂e). Monetary cost = quantity × certificate price.
               </div>
 </div>
 <div class="space-y-2 text-xs font-sans text-on-surface-variant leading-normal">
 <div class="flex items-start gap-2"><strong>SEE</strong>: Specific embedded emissions of the imported goods.</div>
 <div class="flex items-start gap-2"><strong>SEFA</strong>: Specific free-allocation adjustment, illustrated here as B × F.</div>
-<div class="flex items-start gap-2"><strong>SECPP</strong>: Effective carbon price actually paid on the relevant embedded emissions, with evidence.</div>
+<div class="flex items-start gap-2"><strong>SECPP</strong>: Eligible carbon cost actually paid per tonne of goods (€/t goods), net of rebates and supported by evidence.</div>
 <div class="flex items-start gap-2">
 <span class="font-mono font-bold text-primary shrink-0">RP<sub class="text-[9px]">CBAM</sub>:</span>
 <span>CBAM certificate reference price (Q3 2026: €82.32/tCO2e), held constant.</span>
@@ -373,6 +373,7 @@
 <div>
 
 <h2 class="text-2xl font-bold">4.3 Cost Path, 2026–2034</h2>
+<p class="text-sm leading-relaxed">The model estimates the EU declarant's gross obligation, not the Korean exporter's realised loss. If the exporter absorbs 25%, 50% or 100% of the illustrative €60 per tonne, its margin pressure would be €15, €30 or €60 per tonne respectively, before data and verification costs. These are scenarios, not estimated pass-through rates. At €82.32, reducing emissions by 0.10 tCO₂e per tonne lowers the gross cost by about €8.23 while emissions remain above the adjusted benchmark. Lower emissions therefore matter, but investment returns also depend on capital costs, energy prices and demand.</p>
 <p class="text-sm font-serif text-on-surface-variant mt-1 max-w-3xl">
               Illustrative gross cost per tonne at €82.32, before any K-ETS deduction.
             </p>
@@ -741,7 +742,7 @@ document.querySelectorAll('button, a').forEach(function (el) {
   if (el.textContent.indexOf('Print / Save PDF') > -1) el.addEventListener('click', function (e) { e.preventDefault(); window.print(); });
 });
 </script>
-  <script src="leaf-i18n.js?v=chosun-20261204-4"></script>
-<script src="linebreak.js"></script>
-<script src="essay-ui.js"></script>
+  <script src="leaf-i18n.js?v=final-review-20261204"></script>
+<script src="linebreak.js?v=final-review-20261204-r2"></script>
+<script src="essay-ui.js?v=final-review-20261204-r2"></script>
 </body></html>

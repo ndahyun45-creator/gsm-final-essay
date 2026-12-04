@@ -89,7 +89,7 @@
   <link rel="stylesheet" href="leaf-i18n.css?v=chosun-20261204">
 <link rel="stylesheet" href="site-header.css">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site-theme.css">
+<link rel="stylesheet" href="site-theme.css?v=final-review-20261204-r2">
 </head>
 <body class="bg-[#f6faf6] font-body text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
 <!-- Journal Header & Navigation Chrome -->
@@ -188,7 +188,7 @@
                     Step 2: Collect Emissions Data by Installation
                   </h3>
 <p class="text-xs font-body text-on-surface-variant hidden sm:block">
-                    Direct emissions, relevant indirect emissions and precursors.
+                    Direct embedded emissions and relevant precursor data for covered steel goods.
                   </p>
 </div>
 </div>
@@ -277,7 +277,7 @@
 <div class="p-4 rounded bg-[#f0f5f0] border border-[#dfe4df] text-xs font-label">
 <span class="font-bold text-primary block mb-2">Points to negotiate:</span>
 <ul class="list-disc list-inside space-y-1 text-on-surface-variant text-[11px]">
-<li>Review whether to move from DDP to terms such as <strong>FCA (Free Carrier)</strong> or <strong>CPT (Carriage Paid To)</strong>so that the EU buyer handles import clearance and acts as declarant.</li>
+<li>Review whether FCA (Free Carrier) or CPT (Carriage Paid To) better matches the intended division of responsibilities. Identify the legally eligible declarant separately: changing Incoterms alone does not assign CBAM status or settle who ultimately bears the cost.</li>
 <li>Add a <em>carbon price adjustment clause</em> linked to the published CBAM certificate price.</li>
 <li>Add a <em>carbon price documentation clause</em> so that any deduction under CBAM Article 9 can be claimed with evidence.</li>
 </ul>
@@ -377,7 +377,7 @@
                 Narrow the Carbon-Price Gap
               </h3>
 <p class="text-xs font-body text-on-surface-variant leading-relaxed text-justify">
-                K-ETS was about €6 in 2025 while the EU ETS averaged €73. A stronger domestic price would keep more carbon revenue in Korea and raise the Article 9 deduction.
+                K-ETS was about €6 in 2025 while the EU ETS averaged €73. A stronger domestic price may increase the eligible Article 9 deduction only insofar as a higher effective cost is actually paid and evidenced, net of rebates. It can shift carbon revenue to Korea, but does not automatically reduce the firm's combined Korean and EU burden.
               </p>
 </div>
 </div>
@@ -405,7 +405,7 @@
 <tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">1</th><td class="p-3 align-top">Shared emissions data platform</td><td class="p-3 align-top">Start now (within 1 year)</td><td class="p-3 align-top">Low to medium</td><td class="p-3 align-top">Data requests are already arriving, and the other steps depend on data.</td></tr>
 <tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">2</th><td class="p-3 align-top">SME verification support</td><td class="p-3 align-top">Before the first declaration (2027)</td><td class="p-3 align-top">Medium</td><td class="p-3 align-top">Verified actual values are needed to avoid relying on default values.</td></tr>
 <tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">3</th><td class="p-3 align-top">Clean power and hydrogen</td><td class="p-3 align-top">Long term (to 2030 and beyond)</td><td class="p-3 align-top">High</td><td class="p-3 align-top">It cuts real emissions but takes the longest to build, so planning must start early.</td></tr>
-<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">4</th><td class="p-3 align-top">Narrow the carbon-price gap</td><td class="p-3 align-top">Gradual, medium term</td><td class="p-3 align-top">High (cost to firms)</td><td class="p-3 align-top">It raises the deduction but also the domestic burden, so it needs agreement first.</td></tr>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">4</th><td class="p-3 align-top">Narrow the carbon-price gap</td><td class="p-3 align-top">Gradual, medium term</td><td class="p-3 align-top">High<span class="cost-qualifier">(cost to firms)</span></td><td class="p-3 align-top">Any deduction depends on evidenced payments; a higher domestic price also raises costs in Korea.</td></tr>
 </tbody>
 </table>
 </div>
@@ -585,7 +585,7 @@ document.querySelectorAll('button, a').forEach(function (el) {
   if (el.textContent.indexOf('Print / Save PDF') > -1) el.addEventListener('click', function (e) { e.preventDefault(); window.print(); });
 });
 </script>
-  <script src="leaf-i18n.js?v=chosun-20261204-4"></script>
-<script src="linebreak.js"></script>
-<script src="essay-ui.js"></script>
+  <script src="leaf-i18n.js?v=final-review-20261204"></script>
+<script src="linebreak.js?v=final-review-20261204-r2"></script>
+<script src="essay-ui.js?v=final-review-20261204-r2"></script>
 </body></html>
