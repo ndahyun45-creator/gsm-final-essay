@@ -121,6 +121,11 @@
   "Gwangyang EAF completion": "광양 전기로 준공"
 });
   KO["The documented priority is measurement and verification support; the records do not establish recipients’ long-term transition plans."] = "공개 기록에서 확인되는 우선 과제는 측정·검증 지원이다. 수혜기업의 장기 전환계획까지 입증하는 자료는 아니다.";
+  Object.assign(KO, {
+  "My judgement: carbon information is export infrastructure": "필자의 판단: 탄소정보는 수출 인프라이다",
+  "In my view, Korea should treat credible carbon information as export infrastructure, not leave it as a separate paperwork problem for each supplier. Large buyers depend on upstream data, yet small suppliers may lack the staff to produce it. Shared reporting formats and accessible independent verification therefore deserve early public support. This is not a reason to delay decarbonisation; it is a way to make emissions performance visible and commercially usable.": "필자는 한국이 신뢰할 수 있는 탄소정보를 수출 인프라로 다뤄야 하며, 개별 공급기업의 서류업무로만 남겨두어서는 안 된다고 본다. 대형 구매기업도 상류 공급사의 데이터에 의존하지만, 중소 공급기업에는 이를 생산할 인력이 부족할 수 있다. 따라서 공통 보고 형식과 이용 가능한 독립 검증체계에 공공지원의 우선순위를 둘 필요가 있다. 이는 탈탄소화를 미루자는 뜻이 아니라, 배출 성과를 확인하고 거래에 활용할 수 있게 하는 조건을 마련하자는 것이다.",
+  "I would judge support by whether suppliers can reuse verified data across buyers and whether investment produces measured emissions reductions, rather than by the number of systems installed or furnaces announced. The trade-off is that measurement support cannot itself deliver deep emissions cuts, while technology subsidies can lock in costly assets before demand is secure. Policy should fund the information bottleneck early and make longer-term investment support conditional on credible operating and emissions milestones. For exporters, the strategic asset is not the green claim but the ability to substantiate it.": "필자는 지원 성과를 설치한 시스템이나 발표한 전기로의 수보다, 공급기업이 검증 데이터를 여러 구매자에게 재사용할 수 있는지와 투자가 실제 배출 감축으로 이어지는지로 평가하겠다. 측정 지원만으로 대폭적인 감축을 달성할 수는 없지만, 수요가 확보되기 전의 기술 보조금 역시 비용이 큰 자산에 기업을 묶어둘 수 있다. 정책은 정보 병목을 먼저 완화하고, 장기 투자 지원에는 신뢰할 수 있는 가동·배출 성과 이정표를 조건으로 부여해야 한다. 수출기업의 전략적 자산은 친환경 주장 자체보다 그 주장을 입증하는 역량이다."
+});
   var PATTERNS = [
     [/^With ([\d.]+)% free benchmark allocation in (\d{4}), Korean BF-BOF exporters face an estimated CBAM cost of (€[\d.]+)\/t at an allowance settlement price of (€[\d.]+)\.$/,
       '$2년에는 무상 비중이 $1%이고, 인증서 가격이 $4일 때 고로 방식 한국 수출기업의 예상 CBAM 비용은 톤당 $3입니다.'],
