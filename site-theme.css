@@ -1,0 +1,140 @@
+/* shared look for all four pages; loaded last so it wins over each page's original theme */
+:root { --ink: #181d1a; --muted: #495a50; --green: #1b4332; --deep: #012d1d; --line: #d8e2dc; --paper: #f7f9f6;
+  --serif: "Source Serif 4", "Noto Serif KR", serif; --sans: "Hanken Grotesk", "Pretendard", "Malgun Gothic", sans-serif; }
+body { background: var(--paper) !important; color: var(--ink); font-family: var(--serif) !important; }
+main { background: var(--paper) !important; padding-bottom: 32px !important; }
+
+/* two typefaces only: serif for reading, sans for labels, tables and controls */
+main p, main li, main blockquote, main figcaption, main h1, main h2, main h3, main h4 { font-family: var(--serif) !important; }
+main button, main input, main label, main table, main th, main td, main .font-mono, main .font-sans, main .font-sans-ui, main .font-label,
+main span:not(.material-symbols-outlined) { font-family: var(--sans) !important; letter-spacing: normal; }
+main h1 span:not(.material-symbols-outlined), main h2 span:not(.material-symbols-outlined), main h3 span:not(.material-symbols-outlined), main p span:not(.material-symbols-outlined), main blockquote span:not(.material-symbols-outlined) { font-family: inherit !important; }
+main .material-symbols-outlined { font-family: "Material Symbols Outlined" !important; }
+
+/* one type scale */
+main h1 { font-size: 36px !important; line-height: 1.25 !important; font-weight: 700 !important; color: var(--deep) !important; letter-spacing: -0.01em; }
+main h2 { font-size: 26px !important; line-height: 1.35 !important; font-weight: 700 !important; color: var(--deep) !important; }
+main h3 { font-size: 18px !important; line-height: 1.45 !important; font-weight: 700 !important; color: var(--deep); text-transform: none !important; }
+main p, main li { line-height: 1.7 !important; text-align: left !important; }
+main .text-\[10px\], main .text-\[11px\] { font-size: 12px !important; line-height: 1.5 !important; }
+
+/* same content width and left edge as the header on every page */
+main { max-width: 1100px !important; width: 100%; margin: 0 auto !important; padding-left: 24px !important; padding-right: 24px !important; box-sizing: border-box; }
+main .max-w-7xl, main .max-w-5xl { max-width: none !important; padding-left: 0 !important; padding-right: 0 !important; }
+main h2 { text-transform: none !important; }
+
+/* same corners and borders */
+main .rounded, main .rounded-sm, main .rounded-md, main .rounded-lg, main .rounded-xl, main .rounded-xs { border-radius: 8px !important; }
+main .shadow-sm, main .shadow-xs, main .shadow-2xs, main .shadow, main .shadow-md { box-shadow: none !important; }
+
+#course-notes { max-width: 1052px !important; border-radius: 8px; }
+footer#site-footer { max-width: 1100px; margin: 24px auto 0; padding: 20px 24px 28px; border-top: 1px solid var(--line);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font: 400 13px/1.5 var(--sans); color: var(--muted); }
+footer#site-footer a { color: var(--green); text-decoration: underline; }
+
+/* every page title sits flat on the page, at the same left edge */
+main :is(div, section, article, header):has(h1) { background: transparent !important; border: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
+main h2:has(> .material-symbols-outlined) { font-size: 18px !important; font-family: var(--serif) !important; }
+
+
+/* ===== one page template: title, subtitle, numbered sections, one palette ===== */
+main > :first-child { padding-top: 40px !important; }
+main h1 + p, main h1 ~ p:first-of-type { font-family: var(--serif) !important; font-size: 19px !important; font-style: italic; color: var(--muted) !important; }
+main h2 { margin: 0 0 16px !important; text-align: left; }
+main h4 { font-family: var(--serif) !important; font-size: 16px !important; color: var(--deep) !important; }
+main section, main article { border-top: 0 !important; border-bottom: 0 !important; }
+main > section + section, main > section + article, main > article + section { margin-top: 8px; }
+main section[class*="bg-"] { background: transparent !important; }
+main p:not([class*="text-xs"]):not([class*="text-[1"]):not([class*="text-xl"]), main li:not([class*="text-xs"]) { font-size: 15px !important; }
+
+/* green and neutrals only */
+main [class*="text-tertiary"], main [class*="text-[#861f25]"], main [class*="text-[#c8461f]"], main [class*="text-[#bc4749]"], main [class*="text-red-"], main [class*="text-amber-"], main [class*="text-on-tertiary-container"], main [class*="text-error"] { color: var(--green) !important; }
+main [class*="bg-tertiary"], main [class*="bg-red-"], main [class*="bg-amber-"], main [class*="bg-error"], main [class*="bg-[#ffdad8]"], main [class*="bg-[#fff0ef]"], main [class*="bg-[#fdf2f2]"], main [class*="bg-[#861f25]"] { background-color: #e6efe9 !important; color: var(--green) !important; }
+main [class*="border-tertiary"], main [class*="border-red-"], main [class*="border-[#861f25]"], main [class*="border-amber-"], main [class*="border-error"] { border-color: var(--line) !important; }
+main #col-posco h2, main #col-sme h2 { font-size: 18px !important; margin-bottom: 4px !important; }
+main :is(div, section):has(> h2:first-child) { background: transparent !important; border: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
+main [class*="bg-[#8"], main [class*="bg-[#bc4749]"], main [class*="bg-[#55000b]"], main [class*="bg-[#77131c]"] { background-color: #1b4332 !important; color: #fff !important; }
+main [class*="text-[#8"], main [class*="text-[#55000b]"], main [class*="text-[#77131c]"] { color: #1b4332 !important; }
+main [class*="bg-[#ffdad6]"] { background-color: #e6efe9 !important; color: #1b4332 !important; }
+main [class*="text-[#93000a]"] { color: #1b4332 !important; }
+
+/* ===== identical title block on every page ===== */
+main { padding-top: 0 !important; }
+main > .page-title { display: block; margin: 0 !important; padding: 40px 0 28px !important; max-width: none !important; background: none !important; border: 0 !important; }
+main > .page-title h1 { margin: 0 0 10px !important; font: 700 36px/1.25 var(--serif) !important; color: var(--deep) !important; letter-spacing: -0.01em; }
+main > .page-title p.page-sub { margin: 0 !important; font: italic 400 19px/1.5 var(--serif) !important; color: var(--muted) !important; }
+main > .page-title + * { margin-top: 0 !important; padding-top: 0 !important; }
+/* same distance from the title to the first block on every page */
+main > .page-title + *, main > .page-title + * > :first-child, main > .page-title + * > :first-child > :first-child { margin-top: 0 !important; }
+main > .page-title + * { border: 0 !important; background: transparent !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
+main > .page-title + * > :first-child:has(h2) { border: 0 !important; background: transparent !important; box-shadow: none !important; padding: 0 !important; }
+main > .page-title + * [class*="mt-"]:first-child, main > .page-title + * [class*="mt-8"] { margin-top: 0 !important; }
+main > .page-title + *[class*="py-"], main > .page-title + * [class*="py-"]:first-child, main > .page-title + * [class*="pt-"]:first-child { padding-top: 0 !important; }
+main > .page-title { padding-bottom: 32px !important; }
+/* timeline: the white highlight follows the selected phase */
+main [id^="t-btn-"] { background: transparent !important; border: 2px solid transparent !important; transition: none !important; }
+main [id^="t-btn-"][aria-current="true"] { background: #fff !important; border-color: #1b4332 !important; }
+/* longer text: no lonely last words, balanced headings, Korean words stay whole */
+main h1, main h2, main h3, main h4 { text-wrap: balance; }
+main p, main li, main td, main figcaption, main blockquote { text-wrap: pretty; word-break: keep-all; overflow-wrap: break-word; }
+main figcaption { flex-wrap: wrap; column-gap: 12px; row-gap: 2px; }
+main sub, main sup { white-space: nowrap; }
+#card-arbitrage div[class*="bg-"] { background: #e6efe9 !important; color: #1b4332 !important; border-color: #c1d6c9 !important; }
+#transmission ~ section table th:last-child, #transmission ~ section table td:last-child { width: 24%; }
+main table td { vertical-align: top; }
+
+/* sliders: a tall, easy target with a large handle */
+main input[type="range"] { -webkit-appearance: none; appearance: none; height: 28px !important; background: linear-gradient(#cfdcd3, #cfdcd3) center / 100% 8px no-repeat !important; border: 0; padding: 0; }
+main input[type="range"]::-webkit-slider-runnable-track { height: 28px; background: transparent; }
+main input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 24px; height: 24px; margin-top: 2px; border-radius: 50%; background: #1b4332; border: 3px solid #fff; box-shadow: 0 0 0 1px #1b4332; }
+main input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #1b4332; border: 3px solid #fff; }
+/* headings always wrap inside their box */
+main h1, main h2, main h3, main h4 { white-space: normal !important; overflow-wrap: break-word; min-width: 0; }
+#factor-detail-card, #factor-detail-card * { min-width: 0; }
+
+/* the only icons left are arrows that open or move something */
+#factor-detail-card #detail-icon, #factor-detail-card div:has(> #detail-icon) { display: none !important; }
+#hud-detail-icon { display: none !important; }
+main span[class*="w-2"][class*="bg-tertiary"] { background-color: #8a9a90 !important; }
+
+/* Essay-first reference controls */
+.references-accordion {
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.62);
+}
+.references-accordion summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 13px 16px;
+  color: var(--deep);
+  font: 700 13px/1.4 var(--sans);
+  letter-spacing: .01em;
+}
+.references-accordion summary::-webkit-details-marker { display: none; }
+.references-accordion summary::after {
+  content: '+';
+  float: right;
+  color: var(--green);
+  font-size: 18px;
+  line-height: 1;
+}
+.references-accordion[open] summary { border-bottom: 1px solid var(--line); }
+.references-accordion[open] summary::after { content: '−'; }
+.references-accordion > h2 { margin: 16px 16px 0 !important; font-size: 14px !important; }
+.references-accordion > p,
+.references-accordion > ul,
+.references-accordion > ol { margin-left: 16px; margin-right: 16px; }
+.references-accordion > p { margin-top: 12px; }
+.references-accordion > ul,
+.references-accordion > ol { padding-bottom: 8px; }
+#course-notes .references-accordion { margin-top: 0; }
+#course-notes .references-accordion > h2 { display: none; }
+
+/* Formula and compact labels stay inside their cards at every width. */
+.formula-display { min-width: 0; overflow: hidden; }
+.formula-display > div:first-child { min-width: 0; }
+.formula-line { display: block; white-space: nowrap; }
+.formula-display sub { line-height: 0; }
+main .formula-display,
+main .formula-display * { overflow-wrap: normal; word-break: normal; }

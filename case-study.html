@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { margin: 0; padding: 0; background-color: #f6faf6; }
+      body { overscroll-behavior: none; }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f0f5f0; }
+    ::-webkit-scrollbar-thumb { background: #c1c8c2; border-radius: 3px; }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-tint": "#3f6653",
+            "surface-container-low": "#f0f5f0",
+            "on-tertiary-fixed-variant": "#861f25",
+            "surface-bright": "#f6faf6",
+            "primary": "#012d1d",
+            "outline-variant": "#c1c8c2",
+            "on-surface": "#181d1a",
+            "surface-container-highest": "#dfe4df",
+            "outline": "#717973",
+            "inverse-surface": "#2d322f",
+            "on-primary-fixed-variant": "#274e3d",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#410007",
+            "tertiary": "#55000b",
+            "secondary-fixed": "#a1f4c8",
+            "tertiary-fixed-dim": "#ffb3b0",
+            "on-background": "#181d1a",
+            "tertiary-container": "#77131c",
+            "surface-variant": "#dfe4df",
+            "on-error-container": "#93000a",
+            "on-primary-container": "#86af99",
+            "tertiary-fixed": "#ffdad8",
+            "on-secondary-fixed": "#002113",
+            "surface-container": "#ebefea",
+            "error-container": "#ffdad6",
+            "primary-fixed": "#c1ecd4",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#005236",
+            "on-secondary-container": "#1b724f",
+            "surface": "#f6faf6",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "secondary": "#116c4a",
+            "on-primary-fixed": "#002114",
+            "secondary-fixed-dim": "#86d7ad",
+            "background": "#f6faf6",
+            "inverse-on-surface": "#edf2ed",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#a5d0b9",
+            "primary-fixed-dim": "#a5d0b9",
+            "surface-dim": "#d7dbd6",
+            "primary-container": "#1b4332",
+            "on-secondary": "#ffffff",
+            "on-tertiary-container": "#ff807f",
+            "on-surface-variant": "#414844",
+            "surface-container-high": "#e5e9e4",
+            "secondary-container": "#a1f4c8"
+          },
+          fontFamily: {
+            "headline": ["\"Source Serif 4\"", "serif"],
+            "display": ["\"Source Serif 4\"", "serif"],
+            "body": ["\"Source Serif 4\"", "Georgia", "serif"],
+            "label": ["\"Hanken Grotesk\"", "sans-serif"],
+            "mono": ["\"JetBrains Mono\"", "monospace"]
+          }
+        }
+      }
+    }
+  </script>
+<title>5. Case Study | CBAM and Korea’s Steel Exports</title>
+  <link rel="stylesheet" href="leaf-i18n.css?v=chosun-20261204">
+<link rel="stylesheet" href="site-header.css">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site-theme.css">
+</head>
+<body class="bg-[#f6faf6] font-body text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Journal Header & Navigation Chrome -->
+<header id="site-header">
+<div class="sh-in">
+<div class="sh-top">
+<div class="sh-id"><strong>Author: 남다현 (2022312233)</strong><span>• Global Sustainable Management • Professor 손관설</span></div>
+<button type="button" class="sh-print">Print / Save PDF</button>
+</div>
+<nav>
+<a href="index.html">1. Introduction</a>
+<a href="background.html">2. CBAM Background</a>
+<a href="materiality.html">3. Materiality &amp; Risk</a>
+<a href="simulator.html">4. Cost Analysis</a>
+<a href="case-study.html" aria-current="page">5. Case Study</a>
+<a href="conclusion.html">6. Conclusion</a>
+</nav>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="w-full pt-24 pb-20 bg-[#f6faf6]">
+<div class="page-title">
+<h1>Two Exporters, One Carbon Rule</h1>
+<p class="page-sub">What POSCO and smaller firms face, and what to do<sup id="fnref-1" style="font-size:11px;line-height:0;margin-left:2px;scroll-margin-top:110px"><a href="#fn-1" aria-label="Lecture slide note 1" style="color:#116c4a;font-weight:700">[1]</a></sup></p>
+</div>
+
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<!-- Article Title Section -->
+<section class="py-10 border-b border-[#dfe4df]">
+
+<!-- Academic Executive Abstract Box -->
+<div class="mt-8 rounded-lg p-6 bg-[#ffffff] border-l-4 border-l-[#1b4332] border border-[#dfe4df] shadow-xs">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-label uppercase tracking-widest font-bold text-primary flex items-center gap-1.5">
+
+              Summary
+            </span>
+</div>
+<p class="text-sm font-body text-on-surface leading-relaxed text-justify mb-3">
+<strong>Abstract:</strong> CBAM applies the same rules to covered steel goods, but companies do not have the same capacity to respond. For a large integrated producer such as POSCO, the main problem is <em>the timing of investment</em>: hydrogen-based steelmaking will arrive after CBAM costs have started. For smaller exporters, this essay uses a <em>capacity-based scenario</em> rather than a named-firm investigation: the main problem is <em>data and systems</em>. In a 2026 survey of 300 export companies (all industries), 99.3% said customers had asked or would ask for emissions data, and 66.3% used self-built in-house systems. A 2021 survey of 319 SMEs found 56% had no plan to prepare for carbon neutrality.
+          </p>
+
+</div>
+</section>
+<!-- Section 1: Comparative Dual-Track Case Analysis -->
+<section class="py-4">
+<h2 class="text-2xl font-bold" style="margin-bottom:16px">5.1 Two Cases</h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+<!-- COLUMN A: POSCO Case Study -->
+<article class="bg-[#ffffff] rounded-lg border border-[#dfe4df] p-7 shadow-xs flex flex-col gap-6" id="col-posco">
+<!-- Case Header -->
+<div class="border-b border-[#dfe4df] pb-5">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-[#f0f5f0] text-secondary text-[11px] font-label font-bold tracking-wider uppercase border border-[#c1c8c2]">
+                  Case A • Large Integrated Producer
+                </span>
+</div>
+<h2 class="text-2xl font-headline font-bold text-primary">POSCO Holdings Inc.</h2>
+<p class="text-xs font-label text-on-surface-variant mt-1">
+                Integrated blast furnace steelmaker
+              </p>
+</div>
+<!-- Case Photo / Diagrammatic Asset -->
+
+<!-- Case Empirical Data Table -->
+<div>
+<h3 class="text-xs font-label font-bold uppercase tracking-wider text-primary mb-2 flex items-center gap-1.5">
+Profile Used in This Essay
+              </h3>
+<table class="w-full text-left text-xs font-label border-collapse border border-[#dfe4df]">
+<thead>
+<tr class="bg-[#f0f5f0] text-primary">
+<th class="p-2 border border-[#dfe4df] font-bold">Item</th>
+<th class="p-2 border border-[#dfe4df] font-bold">Value</th>
+<th class="p-2 border border-[#dfe4df] font-bold">Note</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#dfe4df] text-on-surface">
+<tr>
+<td class="p-2 border border-[#dfe4df] font-medium">New electric arc furnace</td>
+<td class="p-2 border border-[#dfe4df] font-mono font-bold text-error">2.5 Mt / yr</td>
+<td class="p-2 border border-[#dfe4df] text-on-surface-variant">Gwangyang, completed 2026</td>
+</tr>
+<tr class="bg-[#fcfdfc]">
+<td class="p-2 border border-[#dfe4df] font-medium">Assumed blast furnace intensity</td>
+<td class="p-2 border border-[#dfe4df] font-mono">~2.0 tCO₂e/t</td>
+<td class="p-2 border border-[#dfe4df] text-on-surface-variant">Illustrative assumption</td>
+</tr>
+<tr>
+<td class="p-2 border border-[#dfe4df] font-medium">Illustrative 2026 cost</td>
+<td class="p-2 border border-[#dfe4df] font-mono font-bold text-secondary">about €60 / t</td>
+<td class="p-2 border border-[#dfe4df] text-on-surface-variant">Gross, at €82.32 (see simulator)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Extended Academic Prose: POSCO Decarbonization Horizon -->
+<div class="text-xs font-body text-on-surface leading-relaxed space-y-3 text-justify">
+<h3 class="text-xs font-label font-bold uppercase tracking-wider text-primary">
+                Analysis: Technology and Timing
+              </h3>
+<p>
+                For a large integrated producer, the binding constraint is less basic reporting capacity than process-transition timing. POSCO has capital and in-house technology, but the key issue is a <em>timing mismatch</em> between the EU schedule and commercial deployment.<sup id="fnref-2" style="font-size:11px;line-height:0;margin-left:2px;scroll-margin-top:110px"><a href="#fn-2" aria-label="Lecture slide note 2" style="color:#116c4a;font-weight:700">[2]</a></sup>
+              </p>
+<p>
+                The definitive regime began in January 2026 and free allocation declines through 2034 under current law. POSCO's hydrogen technology,<strong>HyREX</strong> (hydrogen reduction ironmaking), is planned as a 300,000 t/year demonstration plant in Pohang by 2028, with commercial technology development targeted for 2030. It also depends on large supplies of clean power and hydrogen.
+              </p>
+</div>
+<!-- Decarbonization Pathway Roadmap Milestone Box -->
+<div class="p-4 rounded bg-[#f0f5f0] border border-[#dfe4df]">
+<h4 class="text-xs font-label font-bold uppercase tracking-wider text-secondary mb-3">
+                Transition Path
+              </h4>
+<ul class="space-y-2.5 text-xs font-label">
+<li class="flex items-start gap-2.5">
+<span class="px-1.5 py-0.5 rounded bg-[#1b4332] text-white font-mono text-[10px] font-bold mt-0.5">2026</span>
+<div>
+<strong class="text-primary font-bold">Gwangyang Electric Arc Furnace:</strong>
+<span class="text-on-surface-variant"> 2.5 Mt a year, completed in 2026; plays a key role until hydrogen reduction is commercial.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="px-1.5 py-0.5 rounded bg-[#116c4a] text-white font-mono text-[10px] font-bold mt-0.5">2028</span>
+<div>
+<strong class="text-primary font-bold">HyREX Demonstration:</strong>
+<span class="text-on-surface-variant"> 300,000 t a year plant planned in Pohang.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="px-1.5 py-0.5 rounded bg-[#414844] text-white font-mono text-[10px] font-bold mt-0.5">2030</span>
+<div>
+<strong class="text-primary font-bold">Commercial technology:</strong>
+<span class="text-on-surface-variant"> Target for completing development; expansion around Gwangyang to follow (no date given).</span>
+</div>
+</li>
+</ul>
+</div>
+<!-- Case Bottom Diagnostic Synthesis -->
+<div class="p-3.5 rounded border border-[#c1c8c2] bg-[#ffffff] flex items-center justify-between text-xs font-label">
+<div>
+<span class="font-bold text-primary block">Diagnosis:</span>
+<span class="text-on-surface-variant">Investment takes time while CBAM costs rise</span>
+</div>
+<span class="px-2.5 py-1 rounded bg-[#ffdad6] text-[#93000a] font-bold text-[11px] font-mono">
+                Risk: timing
+              </span>
+</div>
+</article>
+<!-- COLUMN B: SME Fabricators Case Study -->
+<article class="bg-[#ffffff] rounded-lg border border-[#dfe4df] p-7 shadow-xs flex flex-col gap-6" id="col-sme">
+<!-- Case Header -->
+<div class="border-b border-[#dfe4df] pb-5">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-[#ffdad8] text-[#77131c] text-[11px] font-label font-bold tracking-wider uppercase border border-[#ffb3b0]">
+                  Case B • Smaller Exporters
+                </span>
+
+</div>
+<h2 class="text-2xl font-headline font-bold text-primary">Smaller Exporters</h2>
+<p class="text-xs font-label text-on-surface-variant mt-1">
+                Smaller suppliers and processors of steel products
+              </p>
+</div>
+<!-- Case Photo / Diagrammatic Asset -->
+
+<!-- Empirical Survey Breakdown Metrics -->
+<div>
+<h3 class="text-xs font-label font-bold uppercase tracking-wider text-primary mb-2 flex items-center gap-1.5">
+Survey Findings
+              </h3>
+<div class="space-y-3 font-label">
+<!-- Bar 1 -->
+<div class="p-3 rounded bg-[#fcfdfc] border border-[#dfe4df]">
+<div class="flex items-center justify-between text-xs mb-1">
+<span class="font-semibold text-primary">Asked, or expect to be asked, for data</span>
+<span class="font-mono font-bold text-[#77131c]">99.3%</span>
+</div>
+
+<p class="text-[11px] text-on-surface-variant mt-1">
+                    2026 survey of 300 export companies, all industries (KCCI and KICOX).
+                  </p>
+</div>
+<!-- Bar 2 -->
+<div class="p-3 rounded bg-[#fcfdfc] border border-[#dfe4df]">
+<div class="flex items-center justify-between text-xs mb-1">
+<span class="font-semibold text-primary">Self-built in-house systems (ERP etc.)</span>
+<span class="font-mono font-bold text-secondary">66.3%</span>
+</div>
+
+<p class="text-[11px] text-on-surface-variant mt-1">
+                    Same survey, multiple answers allowed; no common standard.
+                  </p>
+</div>
+<!-- Bar 3 -->
+<div class="p-3 rounded bg-[#fcfdfc] border border-[#dfe4df]">
+<div class="flex items-center justify-between text-xs mb-1">
+<span class="font-semibold text-primary">SMEs with no plan for carbon neutrality</span>
+<span class="font-mono font-bold text-error">56.0%</span>
+</div>
+
+<p class="text-[11px] text-on-surface-variant mt-1">
+                    2021 KOSME survey of 319 SMEs, cited by OECD (2026). Older data.
+                  </p>
+</div>
+</div>
+</div>
+<!-- Extended Academic Prose: SME Data Deficits -->
+<div class="text-xs font-body text-on-surface leading-relaxed space-y-3 text-justify">
+<h3 class="text-xs font-label font-bold uppercase tracking-wider text-primary">
+                Analysis: Data and Default Values
+              </h3>
+<p>
+                For smaller firms the main weakness is not replacing furnaces but <strong>documenting emissions</strong>.
+              </p>
+<p>Some processed goods need <strong>precursor emissions data</strong>, meaning emissions of the steel they were made from. If suppliers cannot provide it, this is hard to document. Where verified actual values are missing, the EU declarant relies on <strong>default values</strong>, which include a mark-up set by EU rules. The survey figures above are not steel-only; they show a general capacity problem.<sup id="fnref-3" style="font-size:11px;line-height:0;margin-left:2px;scroll-margin-top:110px"><a href="#fn-3" aria-label="Lecture slide note 3" style="color:#116c4a;font-weight:700">[3]</a></sup></p>
+</div>
+<!-- Case Bottom Diagnostic Synthesis -->
+<div class="p-3.5 rounded border border-[#c1c8c2] bg-[#ffffff] flex items-center justify-between text-xs font-label">
+<div>
+<span class="font-bold text-primary block">Diagnosis:</span>
+<span class="text-on-surface-variant">Measurement, staff and systems</span>
+</div>
+<span class="px-2.5 py-1 rounded bg-[#ffdad6] text-[#93000a] font-bold text-[11px] font-mono">
+                Risk: data gap
+              </span>
+</div>
+</article>
+</div>
+</section>
+<!-- Synthesis Callout Banner -->
+<section class="py-8">
+<div class="p-6 rounded-lg bg-[#ffffff] border border-[#dfe4df] border-l-4 border-l-secondary shadow-xs flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+
+<div>
+<h3 class="text-sm font-label font-bold text-primary uppercase tracking-wide">Comparison</h3>
+<p class="text-xs font-body text-on-surface-variant leading-relaxed mt-1">
+                Large producers face a <em>timing problem in investment</em> , while smaller exporters face <em>an immediate data problem</em>. One policy cannot solve both: large producers need clean power and hydrogen, smaller firms need shared data formats and verification support.
+              </p>
+</div>
+</div>
+<a class="px-4 py-2 rounded bg-[#1b4332] text-white text-xs font-label font-semibold hover:bg-secondary transition-colors shrink-0 shadow-xs flex items-center gap-1.5" href="conclusion.html#playbook">
+<span>See the practical steps →</span>
+
+</a>
+</div>
+</section>
+<section class="py-8" id="effectiveness">
+<h2 class="text-2xl font-bold">5.2 Effectiveness and Efficiency<sup id="fnref-4" style="font-size:11px;line-height:0;margin-left:2px;scroll-margin-top:110px"><a href="#fn-4" aria-label="Lecture slide note 4" style="color:#116c4a;font-weight:700">[4]</a></sup></h2>
+<p class="text-base leading-relaxed">I apply the two tests from the course to the two cases. Effectiveness asks whether ESG management builds long-term corporate value with stakeholders. Efficiency asks whether the goals are step-wise, realistic for the firm and able to adapt.</p>
+<h3 class="text-lg font-bold" style="font-family:'Source Serif 4',serif;margin:20px 0 8px">Effectiveness: does the response create long-term value?</h3>
+<div class="rounded-lg bg-white border border-[#d8e2dc] overflow-x-auto">
+<table class="w-full text-sm border-collapse" style="table-layout:fixed;min-width:640px">
+<thead><tr class="bg-[#f0f5f0]"><th class="p-3 text-left" style="width:22%">Criterion</th><th class="p-3 text-left">POSCO</th><th class="p-3 text-left">Smaller exporters</th></tr></thead>
+<tbody>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">Long-term goal</th><td class="p-3 align-top">Hydrogen steelmaking with step-by-step milestones: 2026, 2028 and 2030.</td><td class="p-3 align-top">Attention is mostly on the next data request; the 2021 survey shows many had no plan.</td></tr>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">Work with stakeholders</th><td class="p-3 align-top">Depends on the government and energy suppliers for clean power and hydrogen.</td><td class="p-3 align-top">Depends on EU buyers and material suppliers to exchange emissions data.</td></tr>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">My assessment</th><td class="p-3 align-top">Strong direction, but the main results come after CBAM costs have started.</td><td class="p-3 align-top">Limited so far: complying with requests does not yet reduce emissions.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-bold" style="font-family:'Source Serif 4',serif;margin:20px 0 8px">Efficiency: is the response realistic for the firm’s capability?</h3>
+<div class="rounded-lg bg-white border border-[#d8e2dc] overflow-x-auto">
+<table class="w-full text-sm border-collapse" style="table-layout:fixed;min-width:640px">
+<thead><tr class="bg-[#f0f5f0]"><th class="p-3 text-left" style="width:22%">Criterion</th><th class="p-3 text-left">POSCO</th><th class="p-3 text-left">Smaller exporters</th></tr></thead>
+<tbody>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">Goals matched to capability</th><td class="p-3 align-top">Has capital and technology; uses an electric furnace before hydrogen is ready.</td><td class="p-3 align-top">Should start small: measure first, then verify, then reduce.</td></tr>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">Adapting to changing rules</th><td class="p-3 align-top">Needs to manage investment timing if EU rules or prices change.</td><td class="p-3 align-top">Self-built systems without a common standard make repeated requests costly.</td></tr>
+<tr class="border-t border-[#d8e2dc]"><th class="p-3 text-left align-top font-bold text-[#1b4332]">My assessment</th><td class="p-3 align-top">Reasonably efficient for its size, with a high timing risk.</td><td class="p-3 align-top">Low until shared data formats and verification support exist.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-bold" style="font-family:'Source Serif 4',serif;margin:20px 0 8px">And CBAM itself?</h3>
+<p class="text-base leading-relaxed">As a policy, CBAM is a clear price signal, but it covers only goods sent to the EU, so firms could send cleaner output there without cutting total emissions. Its efficiency is weakest where measurement and verification costs fall on small suppliers. It is too early to judge actual reductions.</p>
+<p class="text-sm text-[#495a50]" style="margin-top:8px">These are my own judgements from public information; I did not examine either firm’s internal organisation.</p>
+</section>
+
+<!-- Section 2: 5-Step Trade Action Playbook (Operational Governance Framework) -->
+
+<!-- Section 3: National Policy Recommendations (Academic Policy Memo) -->
+
+<!-- Section 4: Academic Footnotes, Citations & Methodology -->
+
+
+</div>
+<section id="page-sources" class="py-6" style="border-top:1px solid #d1dcd0 !important;margin-top:32px">
+<h2 class="text-2xl font-bold">Sources for This Page</h2>
+<p class="text-sm text-[#495a50]">All web sources were accessed on 25 November 2026.</p>
+<ul class="text-sm" style="margin-top:12px">
+<li style="margin-bottom:14px"><span style="display:block">The Asia Business Daily (2026, 17 June). <em>POSCO completes Korea’s largest electric furnace, accelerating transition to a decarbonized production system</em>. News article.</span><a class="underline" href="https://view.asiae.co.kr/en/article/2026061715404648609" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://view.asiae.co.kr/en/article/2026061715404648609</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>2.5 Mt electric arc furnace in Gwangyang</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">The Asia Business Daily (2026, 7 October). <em>Steel bets on hydrogen-reduction ironmaking, semiconductors on decarbonization: companies rally behind K-GX projects</em>. News article.</span><a class="underline" href="https://www.asiae.co.kr/en/article/2026100715594000112" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://www.asiae.co.kr/en/article/2026100715594000112</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>HyREX demonstration by 2028, technology by 2030</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">The Elec (EunGyu Kim) (2026, 7 October). <em>POSCO to build 300,000-ton hydrogen-based steel pilot in Pohang by 2028</em>. News article.</span><a class="underline" href="https://www.thelec.net/news/articleView.html?idxno=14479" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://www.thelec.net/news/articleView.html?idxno=14479</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>300,000-tonne HyREX pilot in Pohang</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">eToday (권태성) (2026, 20 August). <em>수출기업 66% 탄소데이터 자체 관리…“비용·인력 부족에 대응 난항”</em>. News report of a KCCI and KICOX survey of 300 exporters, in Korean.</span><a class="underline" href="https://www.etoday.co.kr/news/view/2616143" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://www.etoday.co.kr/news/view/2616143</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>99.3% asked for data, 66.3% in-house systems, 43.3% expect KRW 50 million or more</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">OECD (2026, June). <em>Benchmarking SME decarbonisation policies: Korea</em>. Country note (cites a 2021 KOSME survey of 319 SMEs).</span><a class="underline" href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/benchmarking-sme-decarbonisation-policies-country-notes_397dd5fc/korea_f8dd419e/43745dd4-en.pdf" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/benchmarking-sme-decarbonisation-policies-country-notes_397dd5fc/korea_f8dd419e/43745dd4-en.pdf</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>56% of SMEs had no plan for carbon neutrality (2021)</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">European Commission, Taxation and Customs Union (2026, 5 October). <em>Price of CBAM certificates</em>. Official web page.</span><a class="underline" href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>Q1 €75.36, Q2 €75.28, Q3 €82.32</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">European Parliament and Council (2023). <em>Directive (EU) 2023/959 amending Directive 2003/87/EC</em>. EUR-Lex, CELEX 32023L0959.</span><a class="underline" href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0959" target="_blank" rel="noopener" style="display:block;word-break:break-all">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0959</a><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>Free allocation shares 2026–2034 under current law</span></span></li>
+<li style="margin-bottom:14px"><span style="display:block">손관설 (2026). <em>Global Sustainable Management (INT3003_02), lecture slides, weeks 7 and 9–12</em>. Unpublished course material.</span><span style="display:block;color:#495a50"><strong>Used for:</strong> <span>Course concepts cited in the lecture slide notes</span></span></li>
+</ul>
+</section>
+</main>
+<!-- Academic Journal Footer -->
+<section id="course-notes" style="max-width:1100px;margin:40px auto;padding:24px 28px;border-top:1px solid #d1dcd0;background:#f8f9f5;font-family:'Source Serif 4',serif;font-size:13px;line-height:1.65;color:#3a413d"><h2 style="font-size:15px;font-weight:700;color:#1b4332;margin-bottom:12px">Lecture Slide Notes</h2><p style="margin-bottom:12px">Source: lecture slides, Global Sustainable Management (Prof. 손관설), 2026.</p><ol style="list-style:decimal;padding-left:20px"><li id="fn-1" style="margin-bottom:8px;scroll-margin-top:110px">Lecture 10, “Issue 1: Industrial Difference of ESG Management”, slide 15, asks whether ESG strategy and best practice should differ between companies, and whether a company has to follow its peer group. This comparison is one answer to that question. <span style="color:#495a50">[Global Sustainable Management lecture slides, Prof. 손관설, 2026]</span> <a href="#fnref-1" aria-label="Back to text" style="color:#116c4a">↩</a></li><li id="fn-2" style="margin-bottom:8px;scroll-margin-top:110px">Lecture 9, “Effectiveness and Efficiency of ESG Management”, slide 10: long-term views on capability and eco-system needs, step-wise targets, and long-term structuring of the business model for future survival. <span style="color:#495a50">[Global Sustainable Management lecture slides, Prof. 손관설, 2026]</span> <a href="#fnref-2" aria-label="Back to text" style="color:#116c4a">↩</a></li><li id="fn-3" style="margin-bottom:8px;scroll-margin-top:110px">Lecture 9, “Effectiveness and Efficiency of ESG Management”, slide 11: goals should be step-wise and matched to each company’s capability. <span style="color:#495a50">[Global Sustainable Management lecture slides, Prof. 손관설, 2026]</span> <a href="#fnref-3" aria-label="Back to text" style="color:#116c4a">↩</a></li><li id="fn-4" style="margin-bottom:8px;scroll-margin-top:110px">Lecture 9, “Effectiveness and Efficiency of ESG Management”, slides 10–11: effectiveness concerns long-term corporate value, cooperation with stakeholders, step-wise targets and leadership; efficiency concerns goals matched to capability, a board ESG committee, flexible adaptation and communication. The tables apply some of these criteria; board committees and leadership were not examined. <span style="color:#495a50">[Global Sustainable Management lecture slides, Prof. 손관설, 2026]</span> <a href="#fnref-4" aria-label="Back to text" style="color:#116c4a">↩</a></li></ol></section>
+<footer id="site-footer">
+<span>© 2026 남다현</span>
+<a href="conclusion.html#references">Sources</a>
+</footer>
+<!-- Interactivity Scripts: View Filter, Accordion & Carousel -->
+<script>
+    // View Switcher: click a case to focus it, click it again to see both
+    let activeView = 'all';
+    function switchFilter(view) {
+      if (view === activeView) view = 'all';
+      activeView = view;
+      const colPosco = document.getElementById('col-posco');
+      const colSme = document.getElementById('col-sme');
+      const btnAll = document.getElementById('tab-all');
+      const btnPosco = document.getElementById('tab-posco');
+      const btnSme = document.getElementById('tab-sme');
+
+      // Reset Button Styles
+      [btnAll, btnPosco, btnSme].filter(Boolean).forEach(btn => {
+        btn.className = "px-3 py-1.5 font-medium text-on-surface-variant hover:text-primary transition-colors";
+      });
+
+      if (view === 'posco') {
+        btnPosco.className = "px-3 py-1.5 font-semibold bg-[#1b4332] text-white rounded-xs transition-colors";
+        colPosco.classList.remove('hidden', 'lg:col-span-1');
+        colPosco.classList.add('lg:col-span-2');
+        colSme.classList.add('hidden');
+      } else if (view === 'sme') {
+        btnSme.className = "px-3 py-1.5 font-semibold bg-[#1b4332] text-white rounded-xs transition-colors";
+        colSme.classList.remove('hidden', 'lg:col-span-1');
+        colSme.classList.add('lg:col-span-2');
+        colPosco.classList.add('hidden');
+      } else {
+        if (btnAll) btnAll.className = "";
+        colPosco.classList.remove('hidden', 'lg:col-span-2');
+        colSme.classList.remove('hidden', 'lg:col-span-2');
+        colPosco.classList.add('lg:col-span-1');
+        colSme.classList.add('lg:col-span-1');
+      }
+    }
+
+    // Interactive Accordion for 5-Step Playbook
+    let currentOpen = 1;
+    function toggleAccordion(stepIndex, forceOpen = false) {
+      const content = document.getElementById(`content-${stepIndex}`);
+      const icon = document.getElementById(`icon-${stepIndex}`);
+      const item = document.getElementById(`accordion-item-${stepIndex}`);
+
+      const isCurrentlyHidden = content.classList.contains('hidden');
+
+      if (isCurrentlyHidden || forceOpen) {
+        // Close other items
+        for (let i = 1; i <= 5; i++) {
+          const c = document.getElementById(`content-${i}`);
+          const ic = document.getElementById(`icon-${i}`);
+          const it = document.getElementById(`accordion-item-${i}`);
+          if (c && ic && it) {
+            c.classList.add('hidden');
+            ic.style.transform = 'rotate(0deg)';
+            it.classList.remove('ring-1', 'ring-[#1b4332]');
+          }
+        }
+        content.classList.remove('hidden');
+        icon.style.transform = 'rotate(180deg)';
+        item.classList.add('ring-1', 'ring-[#1b4332]');
+        currentOpen = stepIndex;
+      } else {
+        content.classList.add('hidden');
+        icon.style.transform = 'rotate(0deg)';
+        item.classList.remove('ring-1', 'ring-[#1b4332]');
+        currentOpen = null;
+      }
+    }
+
+    // Carousel Slider for National Policy Recommendations
+    let currentSlide = 1;
+    const totalSlides = 4;
+
+    function rotateSlide(direction) {
+      currentSlide += direction;
+      if (currentSlide > totalSlides) currentSlide = 1;
+      if (currentSlide < 1) currentSlide = totalSlides;
+
+      document.getElementById('slideIndicator').innerText = currentSlide;
+
+      const cards = document.querySelectorAll('.policy-card');
+      cards.forEach((card, idx) => {
+        if (idx + 1 === currentSlide) {
+          card.classList.add('ring-2', 'ring-[#1b4332]', 'bg-[#ffffff]');
+          card.classList.remove('opacity-60');
+        } else {
+          card.classList.remove('ring-2', 'ring-[#1b4332]');
+        }
+      });
+
+      // Smooth scroll on mobile/tablet screens
+      const targetCard = cards[currentSlide - 1];
+      if (window.innerWidth < 1024 && targetCard) {
+        targetCard.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+    }
+
+    // Initial setup on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      if (document.getElementById('content-1')) toggleAccordion(1, true);
+      if (document.getElementById('slideIndicator')) rotateSlide(0);
+    });
+  </script>
+<script>
+document.querySelectorAll('button, a').forEach(function (el) {
+  if (el.textContent.indexOf('Print / Save PDF') > -1) el.addEventListener('click', function (e) { e.preventDefault(); window.print(); });
+});
+</script>
+  <script src="leaf-i18n.js?v=chosun-20261204-4"></script>
+<script src="linebreak.js"></script>
+<script src="essay-ui.js"></script>
+</body></html>
