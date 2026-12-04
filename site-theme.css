@@ -129,6 +129,35 @@ main span[class*="w-2"][class*="bg-tertiary"] { background-color: #8a9a90 !impor
 .references-accordion > ul,
 .references-accordion > ol { padding-bottom: 8px; }
 #course-notes .references-accordion { margin-top: 0; }
+#page-sources, #course-notes { box-sizing: border-box; width: calc(100% - 48px) !important; max-width: 1052px !important; margin: 24px auto !important; padding: 0 !important; border: 0 !important; background: transparent !important; }
+#page-sources .references-accordion, #course-notes .references-accordion { width: 100%; margin: 0; border-radius: 0; box-sizing: border-box; }
+main #page-sources, main #course-notes { width: 100% !important; }
+.references-accordion summary { box-sizing: border-box; min-height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; }
+.references-accordion summary::after { float: none; }
+
+/* Five linked stages: persistent navigation and a continuous reading track. */
+html { scroll-behavior: smooth; }
+.scroll-map { margin: 20px 0 44px; padding: 28px 0 8px; }
+.scroll-map-intro { margin-bottom: 32px; }
+.scroll-map-layout { display: grid; grid-template-columns: 214px minmax(0, 1fr); gap: 36px; align-items: start; }
+.scroll-map-rail { position: sticky; top: 110px; align-self: start; border-left: 1px solid var(--line); }
+.scroll-map-marker { display: grid; grid-template-columns: 28px 1fr; gap: 5px 10px; padding: 16px 12px; border-left: 3px solid transparent; color: var(--muted); text-decoration: none; }
+.scroll-map-marker span { grid-row: span 2; font: 700 12px/1.4 var(--sans); }
+.scroll-map-marker strong { font-size: 17px; }
+.scroll-map-marker small { font: 400 12px/1.5 var(--sans); }
+.scroll-map-marker.is-active, .scroll-map-marker:hover { background: #e8f0eb; border-left-color: var(--green); color: var(--deep); }
+.scroll-map-track { position: relative; }
+.scroll-map-track::before { content: ''; position: absolute; top: 24px; bottom: 40px; left: 19px; border-left: 1px dashed #aab9af; }
+main .scroll-map-step { position: relative; display: grid; grid-template-columns: 40px minmax(0,1fr) 140px; gap: 20px; align-items: start; min-height: 350px; padding: 30px 0 54px; scroll-margin-top: 130px; }
+.scroll-map-step-number { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid #aab9af; border-radius: 50%; background: var(--paper); font: 700 12px/1 var(--sans); }
+.scroll-map-step.is-active .scroll-map-step-number { background: var(--green); color: white; }
+main .scroll-map-step-copy h3 { font-size: 23px !important; margin: 0 0 16px; color: var(--ink); }
+.scroll-map-step-copy p { margin: 0 0 18px; color: var(--ink); }
+.scroll-map-step-copy a { color: var(--green); font: 700 13px/1.5 var(--sans); }
+.scroll-map-evidence { padding: 10px 0 10px 14px; border-left: 2px solid var(--line); }
+.scroll-map-evidence strong { display: block; font-size: 20px; margin-bottom: 10px; overflow-wrap: anywhere; }
+.scroll-map-evidence small { display: block; font: 400 12px/1.5 var(--sans); color: var(--muted); }
+@media print { .scroll-map-rail { position: static; } main .scroll-map-step { min-height: 0; break-inside: avoid; } }
 #course-notes .references-accordion > h2 { display: none; }
 
 /* Formula and compact labels stay inside their cards at every width. */

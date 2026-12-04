@@ -47,6 +47,31 @@
     "CBAM 아래의 탄소 비용": "CBAM 적용에 따른 탄소 비용"
   });
 
+  Object.assign(KO, {
+    "How a carbon rule becomes a trade risk": "탄소 규제가 무역 위험으로 전환되는 과정",
+    "Rule": "규제", "Evidence": "입증", "Price": "비용", "Firms": "기업", "Decision": "대응",
+    "Carbon becomes a condition of entry.": "탄소배출이 시장 접근의 조건이 된다.",
+    "Annual ESG language becomes product data.": "ESG 보고는 제품별 데이터로 구체화된다.",
+    "Free allocation phases out; exposure grows.": "무상할당 축소에 따라 비용 노출이 확대된다.",
+    "Large producers and smaller exporters run on different clocks.": "대형 생산기업과 중소 수출기업의 대응 시계는 다르다.",
+    "Data support and clean capacity must meet.": "데이터 지원과 저탄소 생산역량이 결합되어야 한다.",
+    "CBAM turns an environmental metric into a condition of entry.": "CBAM은 환경 지표를 시장 접근의 조건으로 전환한다.",
+    "The EU does not ask only whether steel is imported. It asks how much carbon is embedded in that steel and places a financial obligation on the EU declarant from 2026.": "EU는 철강의 수입 여부뿐 아니라 해당 제품의 내재배출량을 확인하며, 2026년 수입분부터 EU 신고인에게 금전적 의무를 부과한다.",
+    "financial obligation begins": "금전적 의무의 적용 시작",
+    "The thing being traded is now accompanied by a proof problem.": "철강 거래에는 이제 배출량 입증이라는 과제가 수반된다.",
+    "Company-wide sustainability language is not enough. The exporter needs product-level emissions data, verified where actual values are used, and a record that can travel with the order.": "기업 전체의 지속가능성 보고만으로는 충분하지 않다. 수출기업은 제품별 배출량 데이터와 거래에 연계할 수 있는 기록을 확보해야 하며, 실제 배출값을 사용하는 경우에는 검증이 필요하다.",
+    "of surveyed exporters had faced or expected data requests": "조사 대상 수출기업 중 데이터 요청을 받았거나 예상한 비율",
+    "When free allocation declines, the evidence acquires a price.": "무상할당이 축소되면 배출량 입증은 비용과 직결된다.",
+    "For a high-emission steel route, the illustrative bill rises as the free-allocation factor falls. The calculator is a transparent sensitivity analysis, not a legal filing calculation.": "고배출 철강 공정의 예시 비용은 무상할당 계수가 낮아질수록 증가한다. 계산기는 가정을 명시한 민감도 분석이며, 법적 신고를 위한 산정 도구는 아니다.",
+    "gross cost per tonne as allocation phases out": "무상할당 축소에 따른 톤당 총비용",
+    "The same rule creates two different management problems.": "동일한 규제가 서로 다른 두 경영 과제를 만든다.",
+    "A large integrated producer can invest in furnaces and hydrogen, but faces a timing mismatch. A smaller exporter may first need staff, systems and verified data. The second case is a capacity-based scenario, not a named-firm investigation.": "대형 일관제철 기업은 설비와 수소 기술에 투자할 수 있지만 규제 일정과 기술 도입 시점의 불일치에 직면한다. 중소 수출기업에는 인력·시스템·검증된 데이터의 확보가 선결 과제일 수 있다. 후자는 특정 기업의 실증조사가 아닌 역량에 따른 시나리오이다.",
+    "technology timing versus documentary capacity": "기술 전환 시점과 증빙 역량의 차이",
+    "The practical answer is not one green investment. It is an order of action.": "실무적 대응의 핵심은 개별 친환경 투자보다 실행 순서에 있다.",
+    "Measure and verify first, build shared data support for smaller suppliers, then align clean power and process investment with the regulatory clock. CBAM is the carbon-and-data risk; the separate steel quota duty remains a different trade risk.": "우선 배출량을 측정·검증하고 중소 공급기업을 위한 공동 데이터 지원체계를 구축한 뒤, 저탄소 전력과 공정 투자를 규제 일정에 맞춰 추진해야 한다. CBAM의 탄소·데이터 위험과 별도의 철강 쿼터 관세 위험은 구분하여 관리해야 한다.",
+    "Read the rule and timeline →": "규정과 시행 일정 →", "Read the materiality analysis →": "중요성 분석 →", "Open the cost analysis →": "비용 분석 →", "Compare the two cases →": "두 사례 비교 →", "Read the response and conclusion →": "대응 방안과 결론 →",
+    "CAPEX / DATA": "설비투자 / 데이터", "DATA + CAPACITY": "데이터 + 실행역량"
+  });
   var PATTERNS = [
     [/^With ([\d.]+)% free benchmark allocation in (\d{4}), Korean BF-BOF exporters face an estimated CBAM cost of (€[\d.]+)\/t at an allowance settlement price of (€[\d.]+)\.$/,
       '$2년에는 무상 비중이 $1%이고, 인증서 가격이 $4일 때 고로 방식 한국 수출기업의 예상 CBAM 비용은 톤당 $3입니다.'],
