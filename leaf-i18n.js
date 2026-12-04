@@ -91,6 +91,36 @@
     "Shared formats may reduce repeated reporting costs; this is a testable expectation, not an observed efficiency score.": "공통 형식은 반복 보고 비용을 줄일 수 있다. 이는 관측된 효율성 점수가 아니라 검증할 수 있는 예상이다.",
     "(cost to firms)": "(기업 부담)", "ESRS 1, sections 3.3–3.5": "ESRS 1 제3.3~3.5절"
   });
+  Object.assign(KO, {
+  "5.2 Observed Evidence and Its Limits": "5.2 관측 자료와 해석의 범위",
+  "POSCO reports Scope 1 and 2 emissions of 71,065,170 tCO₂e in 2024 and 69,846,050 in 2025, while reported intensity changes from 2.03 to 2.02 tCO₂e per tonne of steel product.": "포스코가 공시한 Scope 1·2 배출량은 2024년 71,065,170 tCO₂e, 2025년 69,846,050 tCO₂e이며, 배출집약도는 철강 제품 톤당 2.03에서 2.02 tCO₂e로 변했다.",
+  "My calculation gives a 1.72% fall in total emissions but only a 0.49% fall in intensity. This is evidence of a modest change, not proof of a completed process transition. The company-wide Scope 1 and 2 boundary differs from CBAM product accounting, so these values are not substituted into the calculator.": "필자의 계산으로 총배출량은 1.72%, 집약도는 0.49% 감소했다. 이는 소폭의 변화를 보여주지만 공정 전환 완료를 입증하지는 않는다. 기업 전체 Scope 1·2와 CBAM 제품별 산정의 경계가 다르므로 이 수치를 계산기에 대입하지 않았다.",
+  "POSCO separately reports approximately KRW 600 billion invested in the completed Gwangyang EAF, with annual capacity of 2.5 million tonnes. Completion is evidence of deployed capital, not evidence of sustained utilisation or realised CBAM savings. The 2025 emissions series also predates this 2026 facility.": "포스코는 준공된 광양 전기로에 약 6,000억 원을 투자했으며 연산 능력은 250만 톤이라고 별도로 발표했다. 준공은 자본 투입의 증거이지만 지속적 가동률이나 실제 CBAM 절감액의 증거는 아니다. 2025년 배출자료는 이 2026년 설비의 도입 이전 자료이기도 하다.",
+  "At an MSS meeting on 22 May 2024, SMEs reported difficulty obtaining emissions information from overseas material suppliers and requested verification-cost and staffing support. This records a specific supply-chain constraint rather than inferring one from a general survey.": "2024년 5월 22일 중소벤처기업부 간담회에서 중소기업들은 해외 원재료 공급사의 배출정보 확보 어려움을 제기하고 검증비용·전문인력 지원을 요청했다. 이는 일반 설문에서 추론한 문제가 아니라 현장에서 보고된 구체적인 공급망 제약이다.",
+  "A Gyeongnam authority release dated 26 August 2025 names ten selected firms, including Samil Lux Steel (㈜삼일육스틸), matched with providers for product-emissions calculation, verification reporting and training. Selection establishes that support reached named firms; it does not establish verified emissions reductions, lower CBAM bills or representative SME performance.": "2025년 8월 26일 경남지방중소벤처기업청 발표는 ㈜삼일육스틸 등 선정기업 10곳이 제품별 배출량 산정·검증보고서·교육 지원 수행기관과 연결됐음을 기록한다. 선정은 특정 기업에 대한 지원 착수를 확인하지만 배출 감축, CBAM 비용 절감이나 중소기업 전체의 성과를 입증하지는 않는다.",
+  "The comparison now rests on observed investment and emissions disclosures for POSCO and documented data-access problems and support delivery for SMEs. These sources strengthen the capacity argument, while leaving actual contract-level cost pass-through unmeasured.": "따라서 비교는 포스코의 실제 투자·배출 공시와 중소기업의 기록된 정보 접근 문제·지원 착수에 근거한다. 이 자료들은 역량 차이에 관한 논증을 강화하지만, 계약 수준의 실제 비용 전가율은 여전히 측정하지 못한다.",
+  "Reported measure": "공시 지표",
+  "Change (author calculation)": "변화율(필자 계산)",
+  "Scope 1 + 2 (tCO₂e)": "Scope 1 + 2(tCO₂e)",
+  "Intensity (tCO₂e/t steel product)": "집약도(tCO₂e/철강 제품 톤)",
+  "SMEs: documented constraints and named recipients": "중소기업: 기록된 제약과 실명 지원기업",
+  "The comparison separates announced transition plans from reported emissions, completed investment and documented SME support. General surveys provide context; the evidence below tests what can actually be claimed about each response.": "이 비교는 발표된 전환계획과 실제 배출 공시·완료된 투자·기록된 중소기업 지원을 구분한다. 일반 설문은 배경으로 활용하며, 아래 자료를 통해 각 대응에 관해 실제로 주장할 수 있는 범위를 검토한다.",
+  "POSCO (steel operating company)": "포스코(철강 사업회사)",
+  "5.3 Effectiveness and Efficiency": "5.3 효과성과 효율성",
+  "1.2 Key Figures": "1.2 주요 수치",
+  "The model shows rising gross exposure under a fixed carbon price. The case evidence shows why adjustment takes time: POSCO has committed capital, but reported 2024–2025 intensity changes little; SMEs report upstream data barriers. Together these support a two-stage response, without proving how much cost exporters ultimately absorb.": "모형은 탄소가격을 고정해도 총비용 노출이 증가함을 보여준다. 사례 자료는 조정에 시간이 필요한 이유를 설명한다. 포스코는 자본을 투입했지만 공시된 2024~2025년 집약도 변화는 작고, 중소기업은 상류 공급망의 정보 장벽을 보고했다. 두 자료는 단계적 대응의 필요성을 뒷받침하지만 수출기업의 최종 비용 부담 비율을 입증하지는 않는다.",
+  "Prioritise interventions against an observable bottleneck: supplier data access and verification capacity for smaller firms, and the utilisation and emissions performance of new production assets for integrated producers. Assess success using verified product data and measured outcomes, rather than announced capacity alone.": "관측 가능한 병목을 기준으로 대응 우선순위를 정해야 한다. 중소기업에는 공급사 데이터 접근과 검증 역량을, 일관제철 기업에는 신규 생산설비의 가동률과 배출 성과를 우선 점검할 필요가 있다. 성과는 발표된 생산능력만이 아니라 검증된 제품 데이터와 측정된 결과로 평가해야 한다.",
+  "Corporate disclosures and government records add observed evidence, but are not transaction-level causal tests. Company-wide emissions cannot identify a particular product’s CBAM obligation; programme selection cannot establish beneficiaries’ savings. Actual exporter cost absorption, verification expenditure and post-investment outcomes require contract data or follow-up interviews.": "기업 공시와 정부 기록은 관측 근거를 보강하지만 거래 수준의 인과 검증은 아니다. 기업 전체 배출량으로 특정 제품의 CBAM 의무를 산정할 수 없고, 사업 선정으로 수혜기업의 절감 성과를 입증할 수도 없다. 실제 비용 부담률·검증 지출·투자 이후 성과를 확인하려면 계약자료나 후속 인터뷰가 필요하다.",
+  "Used for: reported emissions and intensity; accessed 4 December 2026.": "활용: 공시 배출량·집약도. 2026년 12월 4일 확인.",
+  "Used for: investment and installed capacity; accessed 4 December 2026.": "활용: 투자액·설비능력. 2026년 12월 4일 확인.",
+  "CBAM support meeting and SME feedback": "CBAM 지원방안 간담회 및 중소기업 현장의견",
+  "Used for: reported supplier-data barriers; accessed 4 December 2026.": "활용: 공급사 데이터 확보 애로. 2026년 12월 4일 확인.",
+  "Emissions-calculation support: ten selected firms": "탄소배출량 산정지원: 선정기업 10곳",
+  "Used for: named recipients and support scope, not measured outcomes; accessed 4 December 2026.": "활용: 실명 수혜기업·지원 범위. 측정된 성과 자료는 아님. 2026년 12월 4일 확인.",
+  "Environmental performance data, 2024–2025": "환경 성과 데이터, 2024~2025",
+  "Gwangyang EAF completion": "광양 전기로 준공"
+});
+  KO["The documented priority is measurement and verification support; the records do not establish recipients’ long-term transition plans."] = "공개 기록에서 확인되는 우선 과제는 측정·검증 지원이다. 수혜기업의 장기 전환계획까지 입증하는 자료는 아니다.";
   var PATTERNS = [
     [/^With ([\d.]+)% free benchmark allocation in (\d{4}), Korean BF-BOF exporters face an estimated CBAM cost of (€[\d.]+)\/t at an allowance settlement price of (€[\d.]+)\.$/,
       '$2년에는 무상 비중이 $1%이고, 인증서 가격이 $4일 때 고로 방식 한국 수출기업의 예상 CBAM 비용은 톤당 $3입니다.'],

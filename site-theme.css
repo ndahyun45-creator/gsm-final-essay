@@ -175,5 +175,12 @@ main th, main td { overflow-wrap: normal; word-break: normal; }
 main td:has(> span[style*="font-weight:700"]) { white-space: nowrap; padding-left: 7px !important; padding-right: 7px !important; }
 main td > span[style*="font-weight:700"] { white-space: nowrap !important; font-size: 12px !important; padding-left: 7px !important; padding-right: 7px !important; }
 .cost-qualifier { display: block; white-space: nowrap; }
+#observed-evidence p { margin: 16px 0; }
+#observed-evidence h3 { margin: 28px 0 12px; }
+.evidence-table { border-collapse: collapse; margin: 20px 0; font: 13px/1.5 var(--sans); }
+.evidence-table th, .evidence-table td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.evidence-table thead { background: #e8f0eb; }
+.evidence-table td:not(:first-child) { white-space: nowrap; }
+#observed-evidence a { color: var(--green); text-decoration: underline; }
 main .formula-display,
 main .formula-display * { overflow-wrap: normal; word-break: normal; }
